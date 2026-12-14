@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#01112f">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="谭奇果的蚂蚁集团 DesignArena 评测项目复盘。用 9 组评测题、39 轮匿名对比，展示从需求拆解到模型偏好排序的全过程。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="谭奇果 ｜ DesignArena 大模型前端生成评测">
+<meta property="og:description" content="9 组用例，39 轮匿名对比。谭奇果自述如何设计评测题、验证模型生成结果并提交偏好标注。">
+<meta property="og:image" content="https://tanqiguo532-web.github.io/TQG/cape.jpg">
+<title>谭奇果 · DesignArena 大模型前端生成评测</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="cape.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#process">跳到评测流程</a>
+<header id="topbar">
+  <div class="wrap navline">
+    <a class="brand" href="#overview" aria-label="谭奇果，回到项目概览"><img src="mark.svg" width="36" height="36" alt=""><strong>谭奇果</strong><span>AI 评测作品集</span></a>
+    <nav id="navigation" aria-label="页面导航">
+      <a href="#overview">项目概览</a>
+      <a href="#process">评测流程</a>
+      <a href="#case">灯塔案例</a>
+      <a href="#archive">更多用例</a>
+    </nav>
+    <a class="share btn" href="DesignArena.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 5h11M10 12h11M10 19h11M3 5h2M3 12h2M3 19h2"/></svg>两页 PDF</a>
+  </div>
+</header>
+<main>
+  <section class="cover" id="overview" aria-labelledby="title">
+    <div class="cover-art"><img alt="根据海岬灯塔用例绘制的封面。暮色下的红白灯塔、石阶、码头与渔船。" src="cape.jpg" fetchpriority="high" width="1881" height="836"></div>
+    <div class="wrap hero-body">
+      <div class="hero-text">
+        <p class="meta"><span>蚂蚁集团</span><b></b><span>AI 模型评测</span><i></i><time>2026.11.24 – 12.10</time></p>
+        <h1 id="title"><span lang="en">DesignArena</span><span>大模型前端生成评测</span></h1>
+        <p class="lead">我设计了 9 组评测题，逐一测试模型生成的网页、3D 场景和小游戏，提交了 39 轮偏好选择及判断依据。</p>
+        <div class="ctas">
+          <a class="btn primary" href="#case"><span data-icon="beacon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 21h12M8 21l2-11h4l2 11M8 10h8M9 7V5l3-3 3 3v2M4 6H2m20 0h-2M9 17l6-3"/></svg></span>阅读灯塔案例</a>
+          <a class="btn secondary" href="#process">查看我的工作</a>
+        </div>
+      </div>
+      <dl class="figures" aria-label="项目数据">
+        <div><dt>评测用例</dt><dd>9<span>组</span></dd></div>
+        <div><dt>两两盲评</dt><dd>39<span>轮</span></dd></div>
+        <div><dt>评测维度</dt><dd>4<span>项</span></dd></div>
+        <div><dt>生成场景</dt><dd>3<span>类</span></dd></div>
+      </dl>
+      <p class="artnote"><span data-icon="image"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="M3 17l4-3 3 2 5-5 6 6"/></svg></span>海岬灯塔 · 3D 用例概念图</p>
+    </div>
+  </section>
+
+  <section id="process" class="process block" aria-labelledby="process-heading">
+    <div class="wrap">
+      <div class="section-title">
+        <div><div class="kicker">Workflow</div><h2 id="process-heading">我的工作与交付</h2></div>
+        <p>我为 3 个网站、5 个 3D 场景和 1 款游戏编写了评测题。每题由 4 个模型响应同一条 Prompt，我在提交判断后才能看到模型名称。</p>
+      </div>
+      <ol class="flow">
+        <li><div class="flowicon" data-icon="target"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="M11 13l7-7m-1 1V4l3-3v3h3l-3 3Z"/></svg></div><h3>拆解需求</h3><p>明确使用者和目标，把任务拆成能逐项验证的行为。</p></li>
+        <li><div class="flowicon" data-icon="pen"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5 4 4M3 21l5-1L21 7q2-2-1-4t-4 0L4 15ZM3 4h6M3 9h3m7 12h8"/></svg></div><h3>编写 Prompt</h3><p>写清对象、操作条件、预期反馈和视觉风格。</p></li>
+        <li><div class="flowicon" data-icon="compare"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="8" height="16" rx="2"/><rect x="14" y="4" width="8" height="16" rx="2"/><path d="M5 8h2M17 16h2"/></svg></div><h3>匿名实测</h3><p>按同一路径对比两份作品，重新加载或反向操作来复核异常。</p></li>
+        <li><div class="flowicon" data-icon="checklist"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1" fill="white"/><path d="M8 11l1 1 2-2m3 1h2m-8 5 1 1 2-2m3 1h2"/></svg></div><h3>标注偏好</h3><p>选择更符合需求的作品，勾选维度，记录操作和差异。</p></li>
+        <li><div class="flowicon" data-icon="rank"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21h20M3 18v-7h6m0 7V5h6v13m0-4h6v4"/></svg></div><h3>交付评测记录</h3><p>我提交选择和理由，平台据此汇总每组作品的排序。</p></li>
+      </ol>
+      <div class="specs">
+        <div><h3>评测维度</h3><p>需求完成度<span></span>功能可用性<span></span>交互体验<span></span>视觉美学</p></div>
+        <div><h3>参评模型系列</h3><p lang="en">Kimi<span></span>Ling<span></span>GLM<span></span>DeepSeek</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="case" class="case block" aria-labelledby="case-h">
+    <div class="wrap">
+      <div class="section-title">
+        <div><div class="kicker">01　/　3D · 海岬灯塔</div><h2 id="case-h">讲解员能把镜头停在灯塔上吗？</h2></div>
+        <p>我给海事博物馆设计了一道 3D 展品评测题。观众要能拉近镜头看清灯室，讲解员要能在同一视角反复演示灯光扫过海面。</p>
+      </div>
+      <div class="brief">
+        <h3>我编写的 Prompt 节选</h3>
+        <blockquote>初始从海面上方斜看灯塔，拖拽可环绕海岬，滚轮可拉近查看塔顶灯室。<br/>点击「入夜」，天空与海面渐暗，塔顶亮起一束暖黄色灯光，缓慢旋转并扫过海面。点击「日间」可恢复日照并熄灭塔灯。</blockquote>
+      </div>
+      <div class="views"><figure>
+<svg class="scene" viewBox="0 0 560 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="单束灯光扫过海面，海面光斑同步变化。" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="cAsky" x2="0" y2="1"><stop stop-color="#071b43"/><stop offset="1" stop-color="#285b9b"/></linearGradient>
+  <linearGradient id="cAsea" x2="0" y2="1"><stop stop-color="#195d83"/><stop offset="1" stop-color="#062343"/></linearGradient>
+  <linearGradient id="cAbeam"><stop stop-color="#ffdf87" stop-opacity=".98"/><stop offset="1" stop-color="#ffba59" stop-opacity=".02"/></linearGradient>
+  <radialGradient id="cAglow"><stop stop-color="#ffec9a" stop-opacity=".97"/><stop offset="1" stop-color="#ffb737" stop-opacity="0"/></radialGradient>
+ </defs>
+ <path fill="url(#cAsky)" d="M0 0H560V180H0Z"/>
+ <circle cx="16" cy="12" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="177.7" cy="54.52" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="339.4" cy="97.04" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="501.1" cy="139.56" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="102.8" cy="30.08" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="264.5" cy="72.6" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="426.2" cy="115.12" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="27.9" cy="5.64" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="189.6" cy="48.16" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="351.3" cy="90.68" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="513" cy="133.2" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="114.7" cy="23.72" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="276.4" cy="66.24" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="438.1" cy="108.76" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="39.8" cy="151.28" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="201.5" cy="41.8" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="363.2" cy="84.32" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="524.9" cy="126.84" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="126.6" cy="17.36" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="288.3" cy="59.88" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="450" cy="102.4" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="51.7" cy="144.92" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="213.4" cy="35.44" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="375.1" cy="77.96" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="536.8" cy="120.48" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="138.5" cy="11" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="300.2" cy="53.52" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="461.9" cy="96.04" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="63.6" cy="138.56" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="225.3" cy="29.08" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="387" cy="71.6" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="548.7" cy="114.12" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="150.4" cy="4.64" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="312.1" cy="47.16" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="473.8" cy="89.68" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="75.5" cy="132.2" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="237.2" cy="22.72" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="398.9" cy="65.24" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="0.6" cy="107.76" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="162.3" cy="150.28" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="324" cy="40.8" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="485.7" cy="83.32" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="87.4" cy="125.84" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="249.1" cy="16.36" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="410.8" cy="58.88" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="12.5" cy="101.4" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="174.2" cy="143.92" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="335.9" cy="34.44" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="497.6" cy="76.96" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="99.3" cy="119.48" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="261" cy="10" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="422.7" cy="52.52" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="24.4" cy="95.04" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="186.1" cy="137.56" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="347.8" cy="28.08" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="509.5" cy="70.6" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="111.2" cy="113.12" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="272.9" cy="3.64" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="434.6" cy="46.16" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="36.3" cy="88.68" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="198" cy="131.2" r="0.3" fill="#f5fbff" opacity="0.35"/>
+ <path d="M0 130l44 7 26 16 31-5 22 10 31 12 211 4 62-31 39 7 55-37 42 8v59H0Z" fill="#14345c"/>
+ <path d="M0 148l53 8 31 17h301l94-9 23-15 29 1 29-12v44H0Z" fill="#0a264d"/>
+ <path fill="url(#cAsea)" d="M0 173H560V282H0Z"/><path d="M3 177h3" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M72.7 209.97h11" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M142.4 242.94h19" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M212.1 275.91h27" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M281.8 204.88h35" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M351.5 237.85h43" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M421.2 270.82h3" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M490.9 199.79h11" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M3.6 232.76h19" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M73.3 265.73h27" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M143 194.7h35" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M212.7 227.67h43" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M282.4 260.64h3" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M352.1 189.61h11" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M421.8 222.58h19" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M491.5 255.55h27" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M4.2 184.52h35" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M73.9 217.49h43" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M143.6 250.46h3" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M213.3 179.43h11" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M283 212.4h19" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M352.7 245.37h27" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M422.4 278.34h35" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M492.1 207.31h43" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M4.8 240.28h3" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M74.5 273.25h11" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M144.2 202.22h19" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M213.9 235.19h27" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M283.6 268.16h35" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M353.3 197.13h43" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M423 230.1h3" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M492.7 263.07h11" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M5.4 192.04h19" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M75.1 225.01h27" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M144.8 257.98h35" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M214.5 186.95h43" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M284.2 219.92h3" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M353.9 252.89h11" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M423.6 181.86h19" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M493.3 214.83h27" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M6 247.8h35" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M75.7 280.77h43" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M145.4 209.74h3" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M215.1 242.71h11" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M284.8 275.68h19" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M354.5 204.65h27" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M424.2 237.62h35" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M493.9 270.59h43" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M6.6 199.56h3" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M76.3 232.53h11" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M146 265.5h19" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M215.7 194.47h27" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M285.4 227.44h35" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M355.1 260.41h43" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M424.8 189.38h3" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/>
+ <g transform="translate(0 0)">
+ <g transform="translate(301 66) scale(1 1)"><path class="beampath" fill="url(#cAbeam)" d="M0 -6 L363 -4 L340 219 L0 6Z"/></g><ellipse class="sea-reflex" cx="457" cy="217" rx="98" ry="24" opacity=".94" fill="url(#cAglow)"/>
+ <path d="M73 230l36-20 28-2 67-31 20-20 49-13 60 10 23 14 14 37 43 19-12 8-35 8-215 4Z" fill="#152b42"/>
+ <path fill="#425269" d="M133 210l92-54 51-13 56 10 26 16-40 4-40-5-62 22Z"/>
+ <path fill="#90694a" d="M288 165l31 7 39-3-7 24-23-4-17 22-46 10 9-27Z"/>
+ <path fill="#503d40" d="M329 187l22 6 18 12 33 16-55 12-31-24Z"/>
+ <path fill="#253e54" d="M199 198l38-18 40-10-12 21-39 29-58 19-67-10Z"/>
+ <path fill="#516d54" d="M177 182l42-30 57-11 64 9 18 18-45 1-54-7-38 21-21-3-18 11-26 2Z"/>
+ <g transform="translate(170 193) scale(0.82)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(193 182) scale(1.28)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(210 171) scale(0.87)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(337 161) scale(0.76)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g>
+ <g stroke-linejoin="round"><path fill="#e7c189" d="M221 150v25h43v-25l-22-19Z"/><path fill="#1b3650" d="M211 153l24-26h32l12 19h-19l-20-14-17 21Z"/><path fill="#983b31" d="M212 153l25-26 25 24h-9l-15-13-17 15Z"/><path fill="#553c31" d="M239 175v-18h9v18"/><path d="M225 157h8v9h-8" fill="#ffc569"/></g>
+ <g stroke="#0d2034" stroke-width="1.1"><path fill="#e2e5df" d="M282 155l8-76h22l8 76-17 4Z"/><path d="M287 101l3-21h22l2 21-13 3Z" fill="#e34a3b"/><path d="M283 137l2-17 17 2 15-2 2 17-18 3Z" fill="#d44938"/><path d="M290 80l-8 75 10 2 3-77Z" fill="#163452" opacity=".38" stroke="none"/>
+ <path fill="#173355" d="M276 78h50v6l-25 5-25-5Z"/><path d="M277 77v-9h48v9M283 69v10m9-9v9m18-9v9m8-9v9" fill="none" stroke-width="1.7"/>
+ <path d="M286 78V53h30v25Z" fill="#ffd663"/><path d="M301 54v24m10-24v24m-20-24v24M301 36V24" fill="none" stroke-width="2"/>
+ <path d="M280 53l21-19 21 19Z" fill="#cf3e2d"/><path d="M301 35l-21 18h13Z" fill="#81302b" stroke="none"/><path d="M278 53h46v3h-46Z" fill="#173355"/>
+ <path d="M299 113v-6h4v6M299 133v-6h4v6M298 157v-10a3 3 0 0 1 6 0v10" fill="#ffd375"/></g>
+ <circle fill="url(#cAglow)" cx="301" cy="66" r="39"/><circle fill="#fff6cd" cx="301" cy="66" r="5"/>
+ <path d="M301 161l-26 15 8 16-47 18-23 25" fill="none" stroke="#d5b789" stroke-width="10"/>
+ <path d="M301 161l-26 15 8 16-47 18-23 25" fill="none" stroke="#735647" stroke-dasharray="1.2 4" stroke-width="10"/>
+ <path d="M217 235l-67 19-61-1 8-7 52-1 60-15Z" fill="#b58456"/><path d="M91 246v12m32-14v14m35-17v14m33-24v14" stroke-width="4" stroke="#473633"/>
+ <path d="M56 235l57 1-9 11H66Z" fill="#ca493d"/><path d="M74 236v-10h24v10m-15-12v-18" stroke="#6b5544" stroke-width="3" fill="#ffdfa6"/><path stroke="#d4eced" stroke-width="2" d="M44 250h62m101-9h56m84-4h56m-292 27h78m89-15h35" opacity=".74"/>
+ </g></svg>
+<figcaption><b>作品 A</b>单束暖光，水面光斑同步移动</figcaption></figure>
+<figure>
+<svg class="scene" viewBox="0 0 560 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="两束灯光朝相反方向扫过，水面变化微弱。" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="cBsky" x2="0" y2="1"><stop stop-color="#071b43"/><stop offset="1" stop-color="#285b9b"/></linearGradient>
+  <linearGradient id="cBsea" x2="0" y2="1"><stop stop-color="#195d83"/><stop offset="1" stop-color="#062343"/></linearGradient>
+  <linearGradient id="cBbeam"><stop stop-color="#ffdf87" stop-opacity=".98"/><stop offset="1" stop-color="#ffba59" stop-opacity=".02"/></linearGradient>
+  <radialGradient id="cBglow"><stop stop-color="#ffec9a" stop-opacity=".97"/><stop offset="1" stop-color="#ffb737" stop-opacity="0"/></radialGradient>
+ </defs>
+ <path fill="url(#cBsky)" d="M0 0H560V180H0Z"/>
+ <circle cx="16" cy="12" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="177.7" cy="54.52" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="339.4" cy="97.04" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="501.1" cy="139.56" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="102.8" cy="30.08" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="264.5" cy="72.6" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="426.2" cy="115.12" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="27.9" cy="5.64" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="189.6" cy="48.16" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="351.3" cy="90.68" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="513" cy="133.2" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="114.7" cy="23.72" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="276.4" cy="66.24" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="438.1" cy="108.76" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="39.8" cy="151.28" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="201.5" cy="41.8" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="363.2" cy="84.32" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="524.9" cy="126.84" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="126.6" cy="17.36" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="288.3" cy="59.88" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="450" cy="102.4" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="51.7" cy="144.92" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="213.4" cy="35.44" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="375.1" cy="77.96" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="536.8" cy="120.48" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="138.5" cy="11" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="300.2" cy="53.52" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="461.9" cy="96.04" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="63.6" cy="138.56" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="225.3" cy="29.08" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="387" cy="71.6" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="548.7" cy="114.12" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="150.4" cy="4.64" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="312.1" cy="47.16" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="473.8" cy="89.68" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="75.5" cy="132.2" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="237.2" cy="22.72" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="398.9" cy="65.24" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="0.6" cy="107.76" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="162.3" cy="150.28" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="324" cy="40.8" r="0.3" fill="#f5fbff" opacity="0.35"/><circle cx="485.7" cy="83.32" r="0.56" fill="#f5fbff" opacity="0.47"/><circle cx="87.4" cy="125.84" r="0.82" fill="#f5fbff" opacity="0.59"/><circle cx="249.1" cy="16.36" r="1.08" fill="#f5fbff" opacity="0.71"/><circle cx="410.8" cy="58.88" r="0.3" fill="#f5fbff" opacity="0.83"/><circle cx="12.5" cy="101.4" r="0.56" fill="#f5fbff" opacity="0.35"/><circle cx="174.2" cy="143.92" r="0.82" fill="#f5fbff" opacity="0.47"/><circle cx="335.9" cy="34.44" r="1.08" fill="#f5fbff" opacity="0.59"/><circle cx="497.6" cy="76.96" r="0.3" fill="#f5fbff" opacity="0.71"/><circle cx="99.3" cy="119.48" r="0.56" fill="#f5fbff" opacity="0.83"/><circle cx="261" cy="10" r="0.82" fill="#f5fbff" opacity="0.35"/><circle cx="422.7" cy="52.52" r="1.08" fill="#f5fbff" opacity="0.47"/><circle cx="24.4" cy="95.04" r="0.3" fill="#f5fbff" opacity="0.59"/><circle cx="186.1" cy="137.56" r="0.56" fill="#f5fbff" opacity="0.71"/><circle cx="347.8" cy="28.08" r="0.82" fill="#f5fbff" opacity="0.83"/><circle cx="509.5" cy="70.6" r="1.08" fill="#f5fbff" opacity="0.35"/><circle cx="111.2" cy="113.12" r="0.3" fill="#f5fbff" opacity="0.47"/><circle cx="272.9" cy="3.64" r="0.56" fill="#f5fbff" opacity="0.59"/><circle cx="434.6" cy="46.16" r="0.82" fill="#f5fbff" opacity="0.71"/><circle cx="36.3" cy="88.68" r="1.08" fill="#f5fbff" opacity="0.83"/><circle cx="198" cy="131.2" r="0.3" fill="#f5fbff" opacity="0.35"/>
+ <path d="M0 130l44 7 26 16 31-5 22 10 31 12 211 4 62-31 39 7 55-37 42 8v59H0Z" fill="#14345c"/>
+ <path d="M0 148l53 8 31 17h301l94-9 23-15 29 1 29-12v44H0Z" fill="#0a264d"/>
+ <path fill="url(#cBsea)" d="M0 173H560V282H0Z"/><path d="M3 177h3" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M72.7 209.97h11" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M142.4 242.94h19" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M212.1 275.91h27" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M281.8 204.88h35" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M351.5 237.85h43" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M421.2 270.82h3" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M490.9 199.79h11" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M3.6 232.76h19" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M73.3 265.73h27" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M143 194.7h35" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M212.7 227.67h43" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M282.4 260.64h3" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M352.1 189.61h11" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M421.8 222.58h19" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M491.5 255.55h27" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M4.2 184.52h35" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M73.9 217.49h43" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M143.6 250.46h3" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M213.3 179.43h11" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M283 212.4h19" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M352.7 245.37h27" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M422.4 278.34h35" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M492.1 207.31h43" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M4.8 240.28h3" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M74.5 273.25h11" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M144.2 202.22h19" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M213.9 235.19h27" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M283.6 268.16h35" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M353.3 197.13h43" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M423 230.1h3" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M492.7 263.07h11" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M5.4 192.04h19" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M75.1 225.01h27" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M144.8 257.98h35" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M214.5 186.95h43" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M284.2 219.92h3" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M353.9 252.89h11" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M423.6 181.86h19" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M493.3 214.83h27" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/><path d="M6 247.8h35" stroke="#abfafc" opacity="0.1" stroke-width="0.92"/><path d="M75.7 280.77h43" stroke="#abfafc" opacity="0.17" stroke-width="1.34"/><path d="M145.4 209.74h3" stroke="#abfafc" opacity="0.25" stroke-width="0.5"/><path d="M215.1 242.71h11" stroke="#abfafc" opacity="0.32" stroke-width="0.92"/><path d="M284.8 275.68h19" stroke="#abfafc" opacity="0.4" stroke-width="1.34"/><path d="M354.5 204.65h27" stroke="#abfafc" opacity="0.1" stroke-width="0.5"/><path d="M424.2 237.62h35" stroke="#abfafc" opacity="0.17" stroke-width="0.92"/><path d="M493.9 270.59h43" stroke="#abfafc" opacity="0.25" stroke-width="1.34"/><path d="M6.6 199.56h3" stroke="#abfafc" opacity="0.32" stroke-width="0.5"/><path d="M76.3 232.53h11" stroke="#abfafc" opacity="0.4" stroke-width="0.92"/><path d="M146 265.5h19" stroke="#abfafc" opacity="0.1" stroke-width="1.34"/><path d="M215.7 194.47h27" stroke="#abfafc" opacity="0.17" stroke-width="0.5"/><path d="M285.4 227.44h35" stroke="#abfafc" opacity="0.25" stroke-width="0.92"/><path d="M355.1 260.41h43" stroke="#abfafc" opacity="0.32" stroke-width="1.34"/><path d="M424.8 189.38h3" stroke="#abfafc" opacity="0.4" stroke-width="0.5"/>
+ <g transform="translate(0 0)">
+ <g transform="translate(301 66) scale(1 1)"><path class="beampath" fill="url(#cBbeam)" d="M0 -6 L363 -4 L340 219 L0 6Z"/></g><g transform="translate(301 66) scale(-1 1)"><path class="beampath" fill="url(#cBbeam)" d="M0 -6 L363 -4 L340 219 L0 6Z"/></g><ellipse class="sea-reflex" cx="457" cy="217" rx="98" ry="24" opacity=".09" fill="url(#cBglow)"/>
+ <path d="M73 230l36-20 28-2 67-31 20-20 49-13 60 10 23 14 14 37 43 19-12 8-35 8-215 4Z" fill="#152b42"/>
+ <path fill="#425269" d="M133 210l92-54 51-13 56 10 26 16-40 4-40-5-62 22Z"/>
+ <path fill="#90694a" d="M288 165l31 7 39-3-7 24-23-4-17 22-46 10 9-27Z"/>
+ <path fill="#503d40" d="M329 187l22 6 18 12 33 16-55 12-31-24Z"/>
+ <path fill="#253e54" d="M199 198l38-18 40-10-12 21-39 29-58 19-67-10Z"/>
+ <path fill="#516d54" d="M177 182l42-30 57-11 64 9 18 18-45 1-54-7-38 21-21-3-18 11-26 2Z"/>
+ <g transform="translate(170 193) scale(0.82)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(193 182) scale(1.28)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(210 171) scale(0.87)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g><g transform="translate(337 161) scale(0.76)"><path d="M-2 0v-16h4V0" fill="#72583b"/><path d="M0-55 -13-26 -7-28 -19-11 0-6 16-11 8-27 12-26Z" fill="#154650"/><path d="M0-55 0-6 16-11 8-27 12-26Z" fill="#07263a"/></g>
+ <g stroke-linejoin="round"><path fill="#e7c189" d="M221 150v25h43v-25l-22-19Z"/><path fill="#1b3650" d="M211 153l24-26h32l12 19h-19l-20-14-17 21Z"/><path fill="#983b31" d="M212 153l25-26 25 24h-9l-15-13-17 15Z"/><path fill="#553c31" d="M239 175v-18h9v18"/><path d="M225 157h8v9h-8" fill="#ffc569"/></g>
+ <g stroke="#0d2034" stroke-width="1.1"><path fill="#e2e5df" d="M282 155l8-76h22l8 76-17 4Z"/><path d="M287 101l3-21h22l2 21-13 3Z" fill="#e34a3b"/><path d="M283 137l2-17 17 2 15-2 2 17-18 3Z" fill="#d44938"/><path d="M290 80l-8 75 10 2 3-77Z" fill="#163452" opacity=".38" stroke="none"/>
+ <path fill="#173355" d="M276 78h50v6l-25 5-25-5Z"/><path d="M277 77v-9h48v9M283 69v10m9-9v9m18-9v9m8-9v9" fill="none" stroke-width="1.7"/>
+ <path d="M286 78V53h30v25Z" fill="#ffd663"/><path d="M301 54v24m10-24v24m-20-24v24M301 36V24" fill="none" stroke-width="2"/>
+ <path d="M280 53l21-19 21 19Z" fill="#cf3e2d"/><path d="M301 35l-21 18h13Z" fill="#81302b" stroke="none"/><path d="M278 53h46v3h-46Z" fill="#173355"/>
+ <path d="M299 113v-6h4v6M299 133v-6h4v6M298 157v-10a3 3 0 0 1 6 0v10" fill="#ffd375"/></g>
+ <circle fill="url(#cBglow)" cx="301" cy="66" r="39"/><circle fill="#fff6cd" cx="301" cy="66" r="5"/>
+ <path d="M301 161l-26 15 8 16-47 18-23 25" fill="none" stroke="#d5b789" stroke-width="10"/>
+ <path d="M301 161l-26 15 8 16-47 18-23 25" fill="none" stroke="#735647" stroke-dasharray="1.2 4" stroke-width="10"/>
+ <path d="M217 235l-67 19-61-1 8-7 52-1 60-15Z" fill="#b58456"/><path d="M91 246v12m32-14v14m35-17v14m33-24v14" stroke-width="4" stroke="#473633"/>
+ <path d="M56 235l57 1-9 11H66Z" fill="#ca493d"/><path d="M74 236v-10h24v10m-15-12v-18" stroke="#6b5544" stroke-width="3" fill="#ffdfa6"/><path stroke="#d4eced" stroke-width="2" d="M44 250h62m101-9h56m84-4h56m-292 27h78m89-15h35" opacity=".74"/>
+ </g></svg>
+<figcaption><b>作品 B</b>反向双束，海面亮度变化很小</figcaption></figure></div>
+      <p class="credit">第一轮对比示意图，依据个人评测记录重绘。字母仅代表同一道题内的匿名作品。</p>
+      <div class="decisions">
+        <h3>五轮评测记录</h3>
+        <p>我先切换昼夜，观察光束数量和水面亮度。再拖动、松手、缩放和复位，检查用户能否停在想看的位置。</p>
+        <ol class="rounds"><li><div class="match"><span>01</span>A / B</div><div class="grade">我选 A</div><div class="why"><p>A 的单束暖光和海面光斑同步移动。B 出现反向双束，海面受光变化很弱。</p><small>需求完成度　·　交互体验　·　视觉美学</small></div></li>
+<li><div class="match"><span>02</span>C / D</div><div class="grade">我选 D</div><div class="why"><p>D 的石阶完整通向码头，昼夜和复位入口清晰。C 有部分石阶被遮挡，复位要靠双击。</p><small>需求完成度　·　交互体验</small></div></li>
+<li><div class="match"><span>03</span>A / D</div><div class="grade">我选 D</div><div class="why"><p>D 松手后视角停在原处，可以一键回到全景。A 仍会缓慢自转，讲解员需手动调回角度。</p><small>需求完成度　·　交互体验</small></div></li>
+<li><div class="match"><span>04</span>B / C</div><div class="grade">我选 C</div><div class="why"><p>C 能看清随主光束移动的光斑和夜间岸线。B 的光锥很亮，受光区域却难以辨认。</p><small>需求完成度　·　视觉美学</small></div></li>
+<li><div class="match"><span>05</span>A / C</div><div class="grade">我选 A</div><div class="why"><p>A 拉近时仍能看清灯芯和栏杆。相同的滚轮操作下，C 的灯室上部移出了画面。</p><small>需求完成度　·　交互体验</small></div></li></ol>
+      </div>
+      <div class="result">
+        <div><span>本题最终排序</span><strong>D <i>›</i> A <i>›</i> C <i>›</i> B</strong></div>
+        <p><b>第 3 轮决定了前两名。</b>A 的扫光已符合要求，但画面持续自转，讲解员每次都得重新找角度。D 能在松手后保持视角，还能一键复位，更适合反复演示。</p>
+      </div>
+    </div>
+  </section>
+  <section id="archive" class="block" aria-labelledby="arc-h">
+    <div class="wrap">
+      <div class="section-title">
+        <div><div class="kicker">Product judgement</div><h2 id="arc-h">从用户的下一步发现问题</h2></div>
+        <p>我把评测延伸到第一次操作之后。选好电影的观众还要按时入场，接通水管的玩家也可能回头调整路线。</p>
+      </div>
+      <div class="examples">
+        <article>
+          <div class="case-label"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 4v16M18 4v16M2 9h4M2 15h4M18 9h4M18 15h4M6 12h12"/></svg>02　街角放映室　·　网页设计　·　4 轮</div>
+          <h3>电影开场了，影院还没开门</h3>
+          <div class="schedule"><div>周六开场<strong>15:00</strong></div><div>周日开场<strong>16:30</strong></div><div>放映日开门<strong>18:00</strong></div></div>
+          <p>我用日期筛选排片，再核对页尾的到访说明。作品 B 虽然能筛选，但按页面上的开门时间到店，观众会错过两场电影。「可预约」旁也没有办理入口。</p>
+          <p><b>我选了 A。</b>营业时间覆盖全部场次。选座后，总价随座数更新，出票凭证也列出了座号。观众能据此安排到场时间并完成预约。</p>
+        </article>
+        <article>
+          <div class="case-label"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21v-5C12 9 18 9 22 9c0 4-4 8-10 7ZM12 13C4 13 2 9 2 4c5 0 10 3 10 9ZM6 21h12"/></svg>03　屋顶花房　·　小游戏　·　5 轮</div>
+          <h3>上游断开了，下游仍在通水</h3>
+          <div class="schedule"><div>作品 D 通关<strong>22 步</strong></div><div>断开上游后<strong>D 仍通水</strong></div><div>同样操作下<strong>A 退水</strong></div></div>
+          <p>我用 22 步完成了作品 D 的一局游戏，重玩时棋盘能更换、步数能清零。再把已接通的上游断开，部分脱离水源的直管依然显示蓝色水流。</p>
+          <p><b>这一轮我选了 A。</b>在 A 中，断开后下游退水，重新接通才恢复供水。玩家依靠颜色判断哪段管道需要调整，错误的提示会让人走错下一步。</p>
+        </article>
+      </div>
+      <h3 class="rest-title">其余六组用例</h3>
+      <ul class="catalogue"><li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6c-3-2-7-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-3-1-7-1-10 1Zm0 0v13"/></svg><b>晚灯书局</b></div><span>网页设计　·　5 轮</span><p>填写报名信息后页面没有反馈，到店路线图也未能加载。</p></li>
+<li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="4.7" cy="10" rx="1.65" ry="2.5"/><ellipse cx="19.3" cy="10" rx="1.65" ry="2.5"/><ellipse cx="9" cy="6" rx="1.8" ry="2.6"/><ellipse cx="15" cy="6" rx="1.8" ry="2.6"/><path d="M9 13q3-4 6 0l3 4q2 6-6 3-8 3-6-3Z"/></svg><b>毛孩子之家</b></div><span>网页设计　·　5 轮</span><p>我比较了读者看完动物卡片后，能否直接登记领养意向并联系救助站。</p></li>
+<li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h14v7q0 5-7 5t-7-5ZM17 10h2c4 0 4 6 0 6h-2M6 3v2m4-3v3m4-2v2"/></svg><b>露营咖啡车</b></div><span>3D 场景　·　3 轮</span><p>对照部件清单后再检查空间关系，发现局部零件互相穿插。</p></li>
+<li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 14Q7 19 6 13 0 12 5 8q-2-6 4-4 3-6 6 0 6-2 4 4 5 4-1 5-1 6-6 1Zm0 0v8m0-1 5-2"/><circle cx="12" cy="9" r="2.6"/></svg><b>桌面花艺角落</b></div><span>3D 场景　·　5 轮</span><p>我把花瓶拖动方向失控和灵敏度过高分开记录，区分两者对操作的影响。</p></li>
+<li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M5.5 12a7 7 0 0 1 6.5-6.5M12 18.5a7 7 0 0 0 6.5-6.5"/></svg><b>黑胶唱片机</b></div><span>3D 场景　·　2 轮</span><p>唱片能够跟随拖动，松手后却无法正确放上转盘。</p></li>
+<li><div class="task"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="18" height="12" rx="2"/><path d="M22 10v4M12 9l-3 3h4l-3 3"/></svg><b>桌面数码套件</b></div><span>3D 场景　·　5 轮</span><p>我切换到全屏俯视并微调位置后成功触发充电，将问题定位为吸附位置难以对准。</p></li></ul>
+      <p class="source">根据个人提交记录整理。部分用例存在生成失败的情况，轮数按实际保存的对比统计。排序仅适用于对应题目。</p>
+    </div>
+  </section>
+  <section class="takeaways" aria-label="个人复盘"><div class="wrap reflection">
+    <div><div class="kicker">我的复盘</div><h2>让每一条偏好<br>都有可复核的依据</h2></div>
+    <div class="observations">
+      <p>评测桌面数码套件时，我起初没能让充电宝吸附到底座。切换到全屏俯视并微调位置后，充电终于触发。这样一试，问题就能具体到「吸附位置难以对准」。</p>
+      <p>我把操作条件、预期反馈和实际表现写进偏好理由。复核同一条样本时，评测者能据此区分功能缺失与交互困难，也能看出我为什么选择其中一份作品。</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><strong>谭奇果</strong><span>大模型评测作品集　/　2026</span><a href="#overview">返回顶部 ↑</a></div></footer>
+</body>
+</html>
